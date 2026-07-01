@@ -351,13 +351,17 @@ def main():
 if __name__ == "__main__":
     main()
 
-#kompleksitasnya
-# ALASAN TEKNIS :
-# Operasi paling berat (bottleneck) dalam seluruh rangkaian program 
-# di atas terletak pada fungsi 'sorting_nilai' (Insertion Sort). 
-# Karena terdapat perulangan di dalam perulangan (nested loop),
-# semakin besar jumlah mahasiswa (n), maka beban kalkulasinya akan 
-# tumbuh secara kuadratik. Berdasarkan hukum Big-O (Mencari tingkat 
-# pertumbuhan tertinggi dalam algoritma), tingkat kuadratik O(n^2)
-# selalu lebih dominan dan "menelan" kompleksitas konstan O(1) 
-# ataupun kompleksitas linear O(n).
+# ================= KOMPLEKSITAS PROGRAM =================
+# Tambah Data  : O(n)
+# Hapus Data   : O(1)
+# Searching    : O(1)
+# Sorting      : O(n^2)
+# Simpan File  : O(n)
+#
+# Kompleksitas Dominan : O(n^2)
+#
+# Alasan Teknis:
+# Operasi paling berat terdapat pada fitur Sorting karena menggunakan
+# algoritma Insertion Sort yang memiliki perulangan bersarang (nested loop).
+# Akibatnya, jumlah proses bertambah secara kuadratik seiring banyaknya data,
+# sehingga O(n^2) lebih dominan dibandingkan O(n) dan O(1).
