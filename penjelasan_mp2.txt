@@ -1,0 +1,31 @@
+# ==========================================================
+# ANALISIS KOMPLEKSITAS
+# ==========================================================
+
+# Tambah Data   : O(n)
+# Alasan : Data lama disalin kembali ke dictionary baru menggunakan
+# update(), sehingga seluruh data harus diproses satu per satu.
+
+# Hapus Data    : O(n)
+# Alasan : Program menampilkan seluruh data mahasiswa sebelum proses
+# penghapusan, sehingga harus melakukan perulangan sebanyak n data.
+
+# Cari Data     : O(n)
+# Alasan : Program menampilkan seluruh data mahasiswa terlebih dahulu
+# sebelum melakukan pencarian berdasarkan NIM.
+
+# Sorting Nilai : O(n^2)
+# Alasan : Menggunakan algoritma Insertion Sort yang memiliki nested loop.
+
+# Simpan File   : O(n)
+# Alasan : Seluruh data mahasiswa ditulis satu per satu ke dalam file.
+
+# ==========================================================
+# Kompleksitas Dominan : O(n^2)
+#
+# Alasan :
+# Kompleksitas terbesar berasal dari fitur Sorting Nilai karena
+# menggunakan algoritma Insertion Sort yang memiliki kompleksitas O(n^2).
+# Fitur lainnya hanya memiliki kompleksitas O(n), sehingga kompleksitas
+# dominan keseluruhan program adalah O(n^2).
+# ==========================================================
